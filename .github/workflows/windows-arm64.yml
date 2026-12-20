@@ -1,4 +1,4 @@
-name: Windows ARM64 installer
+name: Build (installer)
 
 on:
   pull_request:
@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   installer:
-    name: installer
+    name: Build (installer)
     runs-on: windows-11-arm
     timeout-minutes: 10
     steps:

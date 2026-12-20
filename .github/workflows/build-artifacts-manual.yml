@@ -1,4 +1,4 @@
-name: Build artifacts (manual)
+name: Build (manual)
 
 on:
   workflow_dispatch:

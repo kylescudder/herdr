@@ -1,4 +1,4 @@
-name: Preview
+name: Release (preview)
 
 on:
   workflow_dispatch:
