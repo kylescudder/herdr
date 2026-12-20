@@ -1,4 +1,4 @@
-name: Trigger Website Deploy
+name: Deploy (website)
 
 on:
   workflow_dispatch:

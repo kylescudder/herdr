@@ -1,4 +1,4 @@
-name: Distribution contract
+name: CI (distribution)
 
 on:
   pull_request:
@@ -48,6 +48,7 @@ concurrency:
 
 jobs:
   validate:
+    name: Check (distribution)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
